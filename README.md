@@ -4,10 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+profile!;Full+Stack+%26+AI+Engineer;Exploring+Agentic+AI+%26+RAG;1000%2B+LeetCode+Problems+Solved;Ex+%26+Incoming+Intern+%40+ServiceNow" alt="Typing SVG" />
 </div>
 
-<div align="center">
-  <img src="IMG_1548.jpeg" alt="Bhuvan Goyal" width="300">
-</div>
-
 ---
 
 ## 🚀 About Me
